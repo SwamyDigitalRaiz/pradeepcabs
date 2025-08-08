@@ -1,0 +1,162 @@
+{
+  "project_info": {
+    "project_number": "2112894718",
+    "project_id": "grecto-727d0",
+    "storage_bucket": "grecto-727d0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2112894718:android:bd023c2ff38ded79a0d7af",
+        "android_client_info": {
+          "package_name": "com.example.deliveryapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByK8tCCZTLnycpKi20UtxTBTlIUB0i34s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2112894718:android:c63aa42fc2f66a13a0d7af",
+        "android_client_info": {
+          "package_name": "com.example.grectodelivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByK8tCCZTLnycpKi20UtxTBTlIUB0i34s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2112894718:android:6d9b939487c6c558a0d7af",
+        "android_client_info": {
+          "package_name": "com.example.handloom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByK8tCCZTLnycpKi20UtxTBTlIUB0i34s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2112894718:android:fad89555c3eb0893a0d7af",
+        "android_client_info": {
+          "package_name": "com.example.hasinipartner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByK8tCCZTLnycpKi20UtxTBTlIUB0i34s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2112894718:android:45f2abfd34e19c60a0d7af",
+        "android_client_info": {
+          "package_name": "com.example.restaurantapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByK8tCCZTLnycpKi20UtxTBTlIUB0i34s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2112894718:android:13016a73e551379aa0d7af",
+        "android_client_info": {
+          "package_name": "com.grecto.grecto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByK8tCCZTLnycpKi20UtxTBTlIUB0i34s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2112894718:android:48bd53f14ecb9f50a0d7af",
+        "android_client_info": {
+          "package_name": "com.ondeindia.pradeepcabs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByK8tCCZTLnycpKi20UtxTBTlIUB0i34s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2112894718:android:3bc6d92ed3855400a0d7af",
+        "android_client_info": {
+          "package_name": "com.yhl.yhl"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByK8tCCZTLnycpKi20UtxTBTlIUB0i34s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
